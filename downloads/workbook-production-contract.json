@@ -1,0 +1,126 @@
+{
+  "version": "1.1",
+  "type": "production_contract_not_completed_activities",
+  "source_pages": {
+    "workbook": [
+      141,
+      188
+    ],
+    "translation_worksheet": [
+      190,
+      213
+    ],
+    "workbook_answers": [
+      125,
+      130
+    ],
+    "translation_answers": [
+      132,
+      137
+    ]
+  },
+  "profiles": {
+    "workbook-only": {
+      "main_pages": 0,
+      "workbook_pages": 4,
+      "translation_pages": 0
+    },
+    "main-workbook": {
+      "main_pages": 6,
+      "workbook_pages": 4,
+      "translation_pages": 0
+    },
+    "full": {
+      "main_pages": 6,
+      "workbook_pages": 4,
+      "translation_pages": 2
+    }
+  },
+  "shared_assets": [
+    "frozen_source",
+    "sentence_ids",
+    "vocabulary",
+    "chunk_reading",
+    "summary_meaning"
+  ],
+  "pages": [
+    {
+      "id": "W1",
+      "name": "Words I",
+      "word_rows": 15,
+      "meaning_copy_count": 1,
+      "spelling_copy_count": 3,
+      "show_meaning": true,
+      "prefilled_first_example": true
+    },
+    {
+      "id": "W2",
+      "name": "Words II",
+      "matching_items": 5,
+      "rewrite_matched_word": true,
+      "new_context_items": 4,
+      "word_bank_items": 4,
+      "translation_ko_required": true
+    },
+    {
+      "id": "W3",
+      "name": "Sentences",
+      "grammar_items": 4,
+      "choices_per_grammar_item": 2,
+      "ordering_items": 4,
+      "meaning_ko_required": true,
+      "accepted_variants_required": true
+    },
+    {
+      "id": "W4",
+      "name": "Organizer",
+      "organizer_blanks": 6,
+      "summary_blanks": 6,
+      "summary_word_bank_items": 6,
+      "personal_response_items": 1,
+      "summary_mask_policy": "different_targets_from_main_when_possible"
+    }
+  ],
+  "translation_worksheet": {
+    "items": 10,
+    "pages": 2,
+    "items_per_page": 5,
+    "reuse_chunk_reading": true,
+    "remove_ko_scaffold": true,
+    "subject_mark": "underline",
+    "verb_mark": "circle",
+    "answer_fields": [
+      "translation_ko",
+      "accepted_variants",
+      "subject_spans",
+      "verb_spans",
+      "marking_policy"
+    ]
+  },
+  "teacher_answers": {
+    "required": true,
+    "generated_from": "completed_data_before_masking",
+    "include": [
+      "words_i",
+      "matching_and_rewrite",
+      "new_context",
+      "grammar_explanations",
+      "ordering_accepted_variants",
+      "organizer_complete",
+      "summary_complete",
+      "personal_response_rubric",
+      "translation_if_enabled"
+    ]
+  },
+  "qa": [
+    "counts",
+    "source_evidence",
+    "answer_surface_forms",
+    "unique_answers",
+    "bank_bijection",
+    "ordering_token_conservation",
+    "summary_alignment",
+    "all_pages_rendered"
+  ],
+  "exceptions": []
+}

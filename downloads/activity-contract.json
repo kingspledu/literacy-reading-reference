@@ -1,0 +1,198 @@
+{
+  "status": "blank_schema_not_generated_content",
+  "layout": {
+    "width_mm": 203.8,
+    "height_mm": 289.7,
+    "main_pages": 6,
+    "workbook_pages": 4,
+    "optional_translation_pages": 2
+  },
+  "unit": {
+    "id": "U01",
+    "title": "",
+    "topic": "",
+    "level": "",
+    "audio_url": null
+  },
+  "source": {
+    "version": "1",
+    "paragraphs": [
+      {
+        "id": "P01",
+        "sentences": [
+          {
+            "id": "S001",
+            "text": ""
+          }
+        ]
+      }
+    ]
+  },
+  "analysis": {
+    "main_idea_ko": "",
+    "structure_type": "comparison|chronology|process|experiment|classification|problem_solution",
+    "paragraph_ideas": [
+      {
+        "paragraph_id": "P01",
+        "idea_ko": "",
+        "evidence_sentence_ids": []
+      }
+    ],
+    "references": [
+      {
+        "sentence_id": "",
+        "surface": "",
+        "referent_or_ellipsis": "",
+        "evidence_sentence_ids": []
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "id": "V01",
+      "lemma": "",
+      "source_form": "",
+      "pos": "",
+      "meaning_ko": "",
+      "intro": true,
+      "evidence_sentence_ids": []
+    }
+  ],
+  "chunk_reading": [
+    {
+      "id": "C01",
+      "source_sentence_ids": [],
+      "chunks_en": [],
+      "scaffold_ko": [],
+      "blanks": [
+        {
+          "id": "",
+          "answer": "",
+          "printed_prefix": "",
+          "printed_suffix": ""
+        }
+      ],
+      "reference_tasks": [],
+      "grammar_note": null
+    }
+  ],
+  "paragraph_review": [
+    {
+      "paragraph_id": "P01",
+      "display_text": "",
+      "summary_ko_complete": "",
+      "blanks": [],
+      "insertion_markers": []
+    }
+  ],
+  "reading_questions": [
+    {
+      "id": "Q01",
+      "skill": "main_idea|detail|inference|application|vocabulary",
+      "format": "mc3|tf2",
+      "stem_ko": "",
+      "choices": [],
+      "answer": null,
+      "evidence_sentence_ids": [],
+      "reason_ko": "",
+      "distractor_reasons": [],
+      "difficulty": "",
+      "target": ""
+    }
+  ],
+  "main_summary": {
+    "complete_text": "",
+    "evidence_sentence_ids": [],
+    "blanks": [
+      {
+        "id": "MS1",
+        "answer_to_write": "",
+        "completed_surface": "",
+        "printed_prefix": "",
+        "printed_suffix": ""
+      }
+    ]
+  },
+  "workbook": {
+    "word_match": {
+      "vocabulary_ids": [],
+      "meaning_order": []
+    },
+    "new_context": [
+      {
+        "id": "N01",
+        "sentence_complete": "",
+        "sentence_blank": "",
+        "translation_ko": "",
+        "answer": "",
+        "target_vocabulary_id": ""
+      }
+    ],
+    "grammar": [
+      {
+        "id": "G01",
+        "source_sentence_ids": [],
+        "sentence_with_choice": "",
+        "choices": [],
+        "answer": "",
+        "reason_ko": ""
+      }
+    ],
+    "ordering": [
+      {
+        "id": "O01",
+        "source_sentence_ids": [],
+        "meaning_ko": "",
+        "shuffled_chunks": [],
+        "answer_sentence": "",
+        "accepted_variants": []
+      }
+    ],
+    "organizer": {
+      "type": "",
+      "nodes": [
+        {
+          "id": "",
+          "title_ko": "",
+          "complete_text": "",
+          "blanks": [],
+          "evidence_sentence_ids": []
+        }
+      ],
+      "edges": []
+    },
+    "summary": {
+      "complete_text": "",
+      "word_bank": [],
+      "blanks": [],
+      "evidence_sentence_ids": []
+    },
+    "personal_response": {
+      "prompt_ko": "",
+      "rubric": [
+        "본문과의 관련성",
+        "이유 또는 구체적 예"
+      ],
+      "sample_answer": null
+    }
+  },
+  "validation": {
+    "expected_counts": {
+      "vocabulary": 15,
+      "intro_vocabulary": 10,
+      "chunk_reading": 10,
+      "reading_questions": 4,
+      "main_summary_blanks": 6,
+      "word_match": 5,
+      "new_context": 4,
+      "grammar": 4,
+      "ordering": 4,
+      "organizer_blanks": 6,
+      "workbook_summary_blanks": 6
+    },
+    "count_policy": "defaults; document justified exceptions",
+    "evidence_checked": false,
+    "answers_checked": false,
+    "layout_checked": false
+  }
+}
